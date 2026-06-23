@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <rect width="1200" height="675" fill="#f6f7f2"/>
+  <rect x="70" y="70" width="1060" height="535" rx="28" fill="#ffffff" stroke="#18212b" stroke-width="4"/>
+  <text x="110" y="155" font-family="Microsoft YaHei, PingFang SC, Arial" font-size="34" font-weight="700" fill="#18212b">诊室里谁说的话，才能被写进病历？</text>
+  <text x="110" y="205" font-family="Microsoft YaHei, PingFang SC, Arial" font-size="21" fill="#52616f">医疗 AI 信息层：从知识调用到事实记录</text>
+  <g transform="translate(110 270)">
+    <rect x="0" y="0" width="260" height="210" rx="18" fill="#e4f1f6" stroke="#18212b" stroke-width="3"/>
+    <text x="34" y="55" font-family="Microsoft YaHei, PingFang SC, Arial" font-size="24" font-weight="700" fill="#18212b">患者自述</text>
+    <text x="34" y="100" font-family="Microsoft YaHei, PingFang SC, Arial" font-size="20" fill="#44515e">主诉</text>
+    <text x="34" y="138" font-family="Microsoft YaHei, PingFang SC, Arial" font-size="20" fill="#44515e">症状描述</text>
+    <text x="34" y="176" font-family="Microsoft YaHei, PingFang SC, Arial" font-size="20" fill="#44515e">需要确认</text>
+  </g>
+  <g transform="translate(470 270)">
+    <rect x="0" y="0" width="260" height="210" rx="18" fill="#fff1d6" stroke="#18212b" stroke-width="3"/>
+    <text x="34" y="55" font-family="Microsoft YaHei, PingFang SC, Arial" font-size="24" font-weight="700" fill="#18212b">家属插话</text>
+    <text x="34" y="100" font-family="Microsoft YaHei, PingFang SC, Arial" font-size="20" fill="#44515e">背景补充</text>
+    <text x="34" y="138" font-family="Microsoft YaHei, PingFang SC, Arial" font-size="20" fill="#44515e">主观判断</text>
+    <text x="34" y="176" font-family="Microsoft YaHei, PingFang SC, Arial" font-size="20" fill="#b54d4a">不能直接入事实</text>
+  </g>
+  <g transform="translate(830 270)">
+    <rect x="0" y="0" width="260" height="210" rx="18" fill="#dceee6" stroke="#18212b" stroke-width="3"/>
+    <text x="34" y="55" font-family="Microsoft YaHei, PingFang SC, Arial" font-size="24" font-weight="700" fill="#18212b">医生判断</text>
+    <text x="34" y="100" font-family="Microsoft YaHei, PingFang SC, Arial" font-size="20" fill="#44515e">检查结果</text>
+    <text x="34" y="138" font-family="Microsoft YaHei, PingFang SC, Arial" font-size="20" fill="#44515e">医学结论</text>
+    <text x="34" y="176" font-family="Microsoft YaHei, PingFang SC, Arial" font-size="20" fill="#236b52">优先采信</text>
+  </g>
+  <path d="M380 375 H450" stroke="#18212b" stroke-width="5" stroke-linecap="round"/>
+  <path d="M740 375 H810" stroke="#18212b" stroke-width="5" stroke-linecap="round"/>
+  <text x="418" y="540" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial" font-size="22" fill="#18212b">不是记录所有声音</text>
+  <text x="782" y="540" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Arial" font-size="22" fill="#18212b">而是裁决哪些能成为事实</text>
+</svg>

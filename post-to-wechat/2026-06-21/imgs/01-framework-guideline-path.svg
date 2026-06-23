@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#2B2B2B" flood-opacity="0.13"/>
+    </filter>
+    <marker id="arrow" markerWidth="14" markerHeight="14" refX="10" refY="7" orient="auto">
+      <path d="M0,0 L12,7 L0,14 Z" fill="#6b5d4f"/>
+    </marker>
+    <style>
+      .title{font:700 52px "Microsoft YaHei","PingFang SC",sans-serif;fill:#2b2b2b}
+      .note{font:500 28px "Microsoft YaHei","PingFang SC",sans-serif;fill:#6b5d4f}
+      .label{font:700 33px "Microsoft YaHei","PingFang SC",sans-serif;fill:#2b2b2b}
+      .small{font:400 23px "Microsoft YaHei","PingFang SC",sans-serif;fill:#4d4d4d}
+      .tiny{font:500 20px "Microsoft YaHei","PingFang SC",sans-serif;fill:#675b52}
+      .chip{font:600 21px "Microsoft YaHei","PingFang SC",sans-serif;fill:#2b2b2b}
+      .line{stroke:#6b5d4f;stroke-width:6;stroke-linecap:round;fill:none;marker-end:url(#arrow)}
+      .softline{stroke:#9a8a7b;stroke-width:4;stroke-linecap:round;fill:none;stroke-dasharray:9 12}
+    </style>
+  </defs>
+  <rect width="1600" height="900" fill="#FFF8EF"/>
+  <circle cx="135" cy="120" r="54" fill="#F2C078" opacity=".32"/>
+  <circle cx="1470" cy="715" r="82" fill="#7AA6A1" opacity=".20"/>
+  <circle cx="1300" cy="130" r="32" fill="#E58A7A" opacity=".28"/>
+
+  <text x="800" y="78" text-anchor="middle" class="title">指南不是答案书，而是一条分层路径</text>
+  <text x="800" y="126" text-anchor="middle" class="note">同一个病名，进入不同的人身上，后面的路会分开</text>
+
+  <g filter="url(#shadow)">
+    <rect x="95" y="185" rx="34" width="360" height="145" fill="#F7E8D8" stroke="#2B2B2B" stroke-width="4"/>
+    <text x="275" y="245" text-anchor="middle" class="label">病名只是入口</text>
+    <text x="275" y="292" text-anchor="middle" class="small">高血压 / 肝癌 / 骨质疏松 / 艾滋病</text>
+  </g>
+
+  <path class="line" d="M455 258 C535 258 545 258 620 258"/>
+
+  <g filter="url(#shadow)">
+    <rect x="620" y="165" rx="30" width="355" height="185" fill="#FFFFFF" stroke="#2B2B2B" stroke-width="4"/>
+    <text x="798" y="220" text-anchor="middle" class="label">继续追问</text>
+    <text x="798" y="262" text-anchor="middle" class="small">不是“这个病怎么治”</text>
+    <text x="798" y="304" text-anchor="middle" class="small">而是“这个人是哪种情况”</text>
+  </g>
+
+  <path class="line" d="M975 258 C1045 258 1055 258 1125 258"/>
+
+  <g filter="url(#shadow)">
+    <rect x="1125" y="185" rx="34" width="380" height="145" fill="#7AA6A1" stroke="#2B2B2B" stroke-width="4"/>
+    <text x="1315" y="245" text-anchor="middle" class="label">适合这个人</text>
+    <text x="1315" y="292" text-anchor="middle" class="small">方案 / 目标 / 节奏 / 风险边界</text>
+  </g>
+
+  <text x="800" y="410" text-anchor="middle" class="note">中间真正花篇幅的，是这些判断条件</text>
+
+  <g filter="url(#shadow)">
+    <rect x="115" y="455" rx="28" width="310" height="200" fill="#B9D8D3" stroke="#2B2B2B" stroke-width="4"/>
+    <text x="270" y="508" text-anchor="middle" class="label">信息够不够</text>
+    <text x="270" y="552" text-anchor="middle" class="small">检查结果</text>
+    <text x="270" y="588" text-anchor="middle" class="small">病史</text>
+    <text x="270" y="624" text-anchor="middle" class="small">正在用什么药</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="455" y="455" rx="28" width="310" height="200" fill="#F8DDA4" stroke="#2B2B2B" stroke-width="4"/>
+    <text x="610" y="508" text-anchor="middle" class="label">处在哪一段</text>
+    <text x="610" y="552" text-anchor="middle" class="small">早期还是进展</text>
+    <text x="610" y="588" text-anchor="middle" class="small">急性还是长期</text>
+    <text x="610" y="624" text-anchor="middle" class="small">是否需要随访</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="795" y="455" rx="28" width="310" height="200" fill="#EFB0A5" stroke="#2B2B2B" stroke-width="4"/>
+    <text x="950" y="508" text-anchor="middle" class="label">风险有多高</text>
+    <text x="950" y="552" text-anchor="middle" class="small">副作用</text>
+    <text x="950" y="588" text-anchor="middle" class="small">禁忌证</text>
+    <text x="950" y="624" text-anchor="middle" class="small">并发症代价</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="1135" y="455" rx="28" width="310" height="200" fill="#C8DDBB" stroke="#2B2B2B" stroke-width="4"/>
+    <text x="1290" y="508" text-anchor="middle" class="label">能不能承受</text>
+    <text x="1290" y="552" text-anchor="middle" class="small">年龄</text>
+    <text x="1290" y="588" text-anchor="middle" class="small">基础病</text>
+    <text x="1290" y="624" text-anchor="middle" class="small">依从性和生活条件</text>
+  </g>
+
+  <path class="softline" d="M270 660 C380 745 585 770 800 770 C1015 770 1220 745 1290 660"/>
+  <rect x="500" y="720" rx="26" width="600" height="88" fill="#FFF4DF" stroke="#E3B57C" stroke-width="4"/>
+  <text x="800" y="775" text-anchor="middle" class="chip">标准不是省掉判断，而是帮助缩小选择范围</text>
+</svg>

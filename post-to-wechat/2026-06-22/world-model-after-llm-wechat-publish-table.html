@@ -1,0 +1,132 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>为什么 LLM 之后，大家又开始谈世界模型？</title>
+  <meta name="author" content="七妙鱼">
+  <meta name="description" content="这篇文章从 AI 产品经理视角解释世界模型为什么突然变热：它不是一个单一技术名词，也不是稳定的学派分类，而是围绕 AI 如何理解世界变化的一组问题。">
+  
+</head>
+<body style="padding: 24px; background: #ffffff; max-width: 860px; margin: 0 auto; text-align: left; font-family: -apple-system-font,BlinkMacSystemFont,'Helvetica Neue','PingFang SC','Hiragino Sans GB','Microsoft YaHei UI','Microsoft YaHei',Arial,sans-serif; font-size: 15px; line-height: 2;">
+  <div id="output">
+    <table class="container" role="presentation" cellspacing="0" cellpadding="0" style="width:100%;border-collapse:separate;border-spacing:0;background-color:rgba(250,249,245,1);border:1px solid rgba(255,255,255,0.01);border-radius:25px;"><tbody><tr><td style="padding:12px 12px;text-align:left;font-family:-apple-system-font,BlinkMacSystemFont,'Helvetica Neue','PingFang SC','Hiragino Sans GB','Microsoft YaHei UI','Microsoft YaHei',Arial,sans-serif;font-size:15px;line-height:2;letter-spacing:0px;font-weight:400;"><p class="p" style="margin: 1.5em 8px; letter-spacing: .1em; color: #3f3f3f;">在一些关于 AI 的讨论里，我反复看到“世界模型”这个词。</p>
+<p class="p" style="margin: 1.5em 8px; letter-spacing: .1em; color: #3f3f3f;">刚开始我以为，它应该是一个很明确的技术概念。就像 Transformer、Diffusion、RAG 这些词一样，虽然背后也复杂，但大致知道是在说哪一类东西。</p>
+<p class="p" style="margin: 1.5em 8px; letter-spacing: .1em; color: #3f3f3f;">可越看越发现，好像不是这样。</p>
+<p class="p" style="margin: 1.5em 8px; letter-spacing: .1em; color: #3f3f3f;">有时候它被用来讨论视频生成和 3D 场景，有时候又出现在机器人、智能体、具身智能的语境里。再往深一点，还有人会把因果模型、可交互环境，以及 VLA、WAM、JEPA 这些方向一起放进来讨论。</p>
+<p class="p" style="margin: 1.5em 8px; letter-spacing: .1em; color: #3f3f3f;">这就有点麻烦了。</p>
+<p class="p" style="margin: 1.5em 8px; letter-spacing: .1em; color: #3f3f3f;">如果这些东西都能和“世界模型”连在一起，那它到底是一个具体模型，还是一种技术路线？还是说，它其实是一个更大的问题，只是被不同方向用不同方式靠近？</p>
+<p class="p" style="margin: 1.5em 8px; letter-spacing: .1em; color: #3f3f3f;">更准确地说，世界模型现在并不是一个边界特别清楚的单一技术名词。它更像是 AI 发展到今天之后，很多方向共同碰到的一个问题：</p>
+<p class="p" style="margin: 1.5em 8px; letter-spacing: .1em; color: #3f3f3f;"><strong style="color: #0F4C81; font-weight: bold; font-size: inherit; text-decoration: underline; text-decoration-color: rgba(237,179,159,.72); text-decoration-thickness: .18em; text-underline-offset: .18em;">如果 AI 不只是处理文本、生成图片、写代码，而是要理解环境、预测变化，并在世界里采取行动，它需要在内部建立一个什么样的“世界”？</strong></p>
+<p class="p" style="margin: 1.5em 8px; letter-spacing: .1em; color: #3f3f3f;">这篇文章不是想给世界模型下一个严格定义。我也不打算写成论文综述。只是想先把这个词背后的几层问题拆开，看看它为什么会在 LLM 之后又被频繁提起。</p>
+<hr class="hr" style="border: none; height: 1px; margin: 2.6em 8px 0.6em; background: linear-gradient(to right, rgba(15, 76, 129, 0), rgba(15, 76, 129, 0.12), rgba(15, 76, 129, 0));"><h2 class="h2" data-heading="true" style="display: block; margin: 3.4em 8px 1.8em; padding: 0.72em 1em 0.72em 0.9em; color: #0F4C81; background: #ffffff; font-weight: bold; text-align: left; border-left: 7px solid #0F4C81; border-radius: 0 8px 8px 0; font-size: calc(16px * 1.18); line-height: 1.45; box-shadow: 0 4px 12px rgba(15, 76, 129, 0.08); box-sizing: border-box;">01 LLM 很强，但它的成功有边界</h2>
+<p class="p" style="margin: 1.5em 8px; letter-spacing: .1em; color: #3f3f3f;">过去几年，LLM 的进展太快了。</p>
+<p class="p" style="margin: 1.5em 8px; letter-spacing: .1em; color: #3f3f3f;">它可以回答问题、总结文章、翻译内容、写方案、生成代码，也可以帮产品经理做竞品分析、整理 PRD、拆需求、改文档。</p>
+<p class="p" style="margin: 1.5em 8px; letter-spacing: .1em; color: #3f3f3f;">这些事情我自己也经常用，所以很难否认它的价值。</p>
+<p class="p" style="margin: 1.5em 8px; letter-spacing: .1em; color: #3f3f3f;">但如果稍微停下来想一下，会发现 LLM 最确定的成功，主要还是发生在自然语言和 coding 这类领域。</p>
+<p class="p" style="margin: 1.5em 8px; letter-spacing: .1em; color: #3f3f3f;">自然语言本来就是一串符号。句子接着句子，段落接着段落。代码也是高度符号化、结构化的序列。变量、函数、调用关系、文件结构，虽然复杂，但它们大体上可以被组织成 token，再由模型学习其中的模式。</p>
+<p class="p" style="margin: 1.5em 8px; letter-spacing: .1em; color: #3f3f3f;">所以 LLM 很擅长处理“语言里的世界”。</p>
+<p class="p" style="margin: 1.5em 8px; letter-spacing: .1em; color: #3f3f3f;">它能读懂一段文字，接住上下文，再生成下一段更合理的话。它也能看懂一段代码，推断函数意图，再补全后面的实现。</p>
+<p class="p" style="margin: 1.5em 8px; letter-spacing: .1em; color: #3f3f3f;">但真实世界不是一串文本。</p>
+<p class="p" style="margin: 1.5em 8px; letter-spacing: .1em; color: #3f3f3f;">一个杯子会不会倒，不只取决于我们怎么描述它，还取决于它的位置、重心、桌面的倾斜角度、有没有外力碰到它。一个人过马路，也不是一句“行人正在移动”就能概括，还涉及速度、视线、遮挡、车辆反应、环境变化。</p>
+<p class="p" style="margin: 1.5em 8px; letter-spacing: .1em; color: #3f3f3f;">真实世界有空间，有时间，有动作，有反馈，还有很多我们看不见的隐藏因素。</p>
+<p class="p" style="margin: 1.5em 8px; letter-spacing: .1em; color: #3f3f3f;">这就是 LLM 之后大家又开始谈世界模型的原因之一。</p>
+<p class="p" style="margin: 1.5em 8px; letter-spacing: .1em; color: #3f3f3f;">不是因为 LLM 不重要。恰恰是因为 LLM 已经把语言和代码这条路走得足够远，我们才更清楚地看到下一道坎在哪里：</p>
+<p class="p" style="margin: 1.5em 8px; letter-spacing: .1em; color: #3f3f3f;">AI 不仅要会回答，还要能理解环境怎么变化。</p>
+<p class="p" style="margin: 1.5em 8px; letter-spacing: .1em; color: #3f3f3f;"><img class="article-img" src="imgs/01-comparison-token-world.png" alt="LLM 擅长语言和代码，但真实世界包含空间、时间、动作和反馈" style="display: block; width: 100%; margin: 1.5em auto; border-radius: 8px;"></p>
+<hr class="hr" style="border: none; height: 1px; margin: 2.6em 8px 0.6em; background: linear-gradient(to right, rgba(15, 76, 129, 0), rgba(15, 76, 129, 0.12), rgba(15, 76, 129, 0));"><h2 class="h2" data-heading="true" style="display: block; margin: 3.4em 8px 1.8em; padding: 0.72em 1em 0.72em 0.9em; color: #0F4C81; background: #ffffff; font-weight: bold; text-align: left; border-left: 7px solid #0F4C81; border-radius: 0 8px 8px 0; font-size: calc(16px * 1.18); line-height: 1.45; box-shadow: 0 4px 12px rgba(15, 76, 129, 0.08); box-sizing: border-box;">02 先从最简单的问题开始：接下来会怎样？</h2>
+<p class="p" style="margin: 1.5em 8px; letter-spacing: .1em; color: #3f3f3f;">理解世界模型，可以先从一个很朴素的问题开始：</p>
+<p class="p" style="margin: 1.5em 8px; letter-spacing: .1em; color: #3f3f3f;"><strong style="color: #0F4C81; font-weight: bold; font-size: inherit; text-decoration: underline; text-decoration-color: rgba(237,179,159,.72); text-decoration-thickness: .18em; text-underline-offset: .18em;">世界接下来会怎样？</strong></p>
+<p class="p" style="margin: 1.5em 8px; letter-spacing: .1em; color: #3f3f3f;">比如给模型一段视频，它能不能预测后面几秒会发生什么？球会不会继续滚？人会不会转身？车会不会往前开？桌边的杯子会不会掉下来？</p>
+<p class="p" style="margin: 1.5em 8px; letter-spacing: .1em; color: #3f3f3f;">这听起来像视频生成，但它不只是“生成一段好看的视频”。</p>
+<p class="p" style="margin: 1.5em 8px; letter-spacing: .1em; color: #3f3f3f;">如果一个模型能生成合理的后续画面，至少说明它学到了一些世界变化的规律。哪些东西会保持连续，哪些东西会被遮挡，哪些动作会带来变化，哪些变化在物理上不太可能。</p>
+<p class="p" style="margin: 1.5em 8px; letter-spacing: .1em; color: #3f3f3f;">所以今天很多视频生成、3D 生成、可交互环境生成的工作，会被放进世界模型的讨论里。</p>
+<p class="p" style="margin: 1.5em 8px; letter-spacing: .1em; color: #3f3f3f;">它们的技术路线不一定一样，但背后都在靠近一个问题：模型能不能学到世界随时间变化的规律？</p>
+<p class="p" style="margin: 1.5em 8px; letter-spacing: .1em; color: #3f3f3f;">这里有一个很直观的类比。</p>
+<p class="p" style="margin: 1.5em 8px; letter-spacing: .1em; color: #3f3f3f;">语言模型是在预测下一段话。它根据前面的上下文，判断后面最可能出现什么。</p>
+<p class="p" style="margin: 1.5em 8px; letter-spacing: .1em; color: #3f3f3f;">世界模型更像是在预测下一段世界。它根据当前看到的环境，预测接下来可能发生什么。</p>
+<p class="p" style="margin: 1.5em 8px; letter-spacing: .1em; color: #3f3f3f;">当然，这里也不能说得太满。</p>
+<p class="p" style="margin: 1.5em 8px; letter-spacing: .1em; color: #3f3f3f;">能生成连续画面，不等于真的理解世界。一个视频看起来很真实，里面的物理规律也可能只是短时间内“像那么回事”。就像一个人能把医学术语说得很流畅，不代表他真的会看病。</p>
+<p class="p" style="margin: 1.5em 8px; letter-spacing: .1em; color: #3f3f3f;">但不管怎样，“预测世界会怎样继续”，确实是世界模型最容易被理解的一层。</p>
+<p class="p" style="margin: 1.5em 8px; letter-spacing: .1em; color: #3f3f3f;">它让 AI 从识别当前状态，往预测未来状态迈了一步。</p>
+<hr class="hr" style="border: none; height: 1px; margin: 2.6em 8px 0.6em; background: linear-gradient(to right, rgba(15, 76, 129, 0), rgba(15, 76, 129, 0.12), rgba(15, 76, 129, 0));"><h2 class="h2" data-heading="true" style="display: block; margin: 3.4em 8px 1.8em; padding: 0.72em 1em 0.72em 0.9em; color: #0F4C81; background: #ffffff; font-weight: bold; text-align: left; border-left: 7px solid #0F4C81; border-radius: 0 8px 8px 0; font-size: calc(16px * 1.18); line-height: 1.45; box-shadow: 0 4px 12px rgba(15, 76, 129, 0.08); box-sizing: border-box;">03 但智能体不能只是旁观</h2>
+<p class="p" style="margin: 1.5em 8px; letter-spacing: .1em; color: #3f3f3f;">只会预测还不够。</p>
+<p class="p" style="margin: 1.5em 8px; letter-spacing: .1em; color: #3f3f3f;">如果模型只是预测世界自然延续，它还是一个旁观者。</p>
+<p class="p" style="margin: 1.5em 8px; letter-spacing: .1em; color: #3f3f3f;">但智能体不是旁观者。智能体要做事。</p>
+<p class="p" style="margin: 1.5em 8px; letter-spacing: .1em; color: #3f3f3f;">机器人要伸手拿杯子，自动驾驶要决定是否变道，软件 Agent 要点击按钮、调用工具、修改文件，医疗系统可能要建议下一步检查或治疗。</p>
+<p class="p" style="margin: 1.5em 8px; letter-spacing: .1em; color: #3f3f3f;">到了这些场景里，问题就变了。</p>
+<p class="p" style="margin: 1.5em 8px; letter-spacing: .1em; color: #3f3f3f;">不是“接下来会发生什么”，而是：</p>
+<p class="p" style="margin: 1.5em 8px; letter-spacing: .1em; color: #3f3f3f;"><strong style="color: #0F4C81; font-weight: bold; font-size: inherit; text-decoration: underline; text-decoration-color: rgba(237,179,159,.72); text-decoration-thickness: .18em; text-underline-offset: .18em;">如果我做了这个动作，世界会发生什么变化？</strong></p>
+<p class="p" style="margin: 1.5em 8px; letter-spacing: .1em; color: #3f3f3f;">这一步很关键。</p>
+<p class="p" style="margin: 1.5em 8px; letter-spacing: .1em; color: #3f3f3f;">因为一旦有了行动，世界就不再只是自动往前播放。模型自己的选择，会改变后续状态。</p>
+<p class="p" style="margin: 1.5em 8px; letter-spacing: .1em; color: #3f3f3f;">机器人手伸得太快，杯子可能会倒。车转向太早，可能会影响旁边车辆。Agent 点错按钮，页面状态可能进入另一条流程。医疗判断里，如果选择先做某个检查，后面的信息路径也会随之改变。</p>
+<p class="p" style="margin: 1.5em 8px; letter-spacing: .1em; color: #3f3f3f;">从产品视角看，这个变化很实际。</p>
+<p class="p" style="margin: 1.5em 8px; letter-spacing: .1em; color: #3f3f3f;">很多 AI 产品如果只是“生成一个答案”，它面对的是一次性输出。但真实任务往往不是这样。真实任务是一连串状态变化：做一步，观察结果，再决定下一步。</p>
+<p class="p" style="margin: 1.5em 8px; letter-spacing: .1em; color: #3f3f3f;">所以智能体和普通问答系统的区别，不只是多了几个工具调用。</p>
+<p class="p" style="margin: 1.5em 8px; letter-spacing: .1em; color: #3f3f3f;">更重要的是，它要在环境里持续行动。每一个动作都会改变环境，环境变化又会反过来影响下一步决策。</p>
+<p class="p" style="margin: 1.5em 8px; letter-spacing: .1em; color: #3f3f3f;">当模型开始把“动作”也考虑进去，它就不再只是判断世界会自然变成什么样，而是在判断：如果系统自己做了某件事，后面的状态会怎么变。</p>
+<p class="p" style="margin: 1.5em 8px; letter-spacing: .1em; color: #3f3f3f;">这也是为什么机器人、智能体规划，以及 VLA、WAM 这些方向，会和世界模型联系在一起。VLA 通常指 Vision-Language-Action，也就是把视觉、语言和动作连接起来的模型；WAM 可以理解为 World Action Model，重点是让模型学习动作会怎样改变世界。</p>
+<p class="p" style="margin: 1.5em 8px; letter-spacing: .1em; color: #3f3f3f;">所以这一层的关键，不是多记几个新名词，而是理解一个变化：</p>
+<p class="p" style="margin: 1.5em 8px; letter-spacing: .1em; color: #3f3f3f;">预测，是站在旁边看世界会怎么继续。</p>
+<p class="p" style="margin: 1.5em 8px; letter-spacing: .1em; color: #3f3f3f;">行动，是把自己放进世界里，判断“我做了这一步之后，接下来会怎样”。</p>
+<p class="p" style="margin: 1.5em 8px; letter-spacing: .1em; color: #3f3f3f;">到了这一步，世界模型才真正开始和智能体接上。</p>
+<p class="p" style="margin: 1.5em 8px; letter-spacing: .1em; color: #3f3f3f;"><img class="article-img" src="imgs/02-flowchart-prediction-action.png" alt="世界模型从旁观预测走向行动预测" style="display: block; width: 100%; margin: 1.5em auto; border-radius: 8px;"></p>
+<hr class="hr" style="border: none; height: 1px; margin: 2.6em 8px 0.6em; background: linear-gradient(to right, rgba(15, 76, 129, 0), rgba(15, 76, 129, 0.12), rgba(15, 76, 129, 0));"><h2 class="h2" data-heading="true" style="display: block; margin: 3.4em 8px 1.8em; padding: 0.72em 1em 0.72em 0.9em; color: #0F4C81; background: #ffffff; font-weight: bold; text-align: left; border-left: 7px solid #0F4C81; border-radius: 0 8px 8px 0; font-size: calc(16px * 1.18); line-height: 1.45; box-shadow: 0 4px 12px rgba(15, 76, 129, 0.08); box-sizing: border-box;">04 再往下，是机制问题</h2>
+<p class="p" style="margin: 1.5em 8px; letter-spacing: .1em; color: #3f3f3f;">但真实世界还有更麻烦的一层。</p>
+<p class="p" style="margin: 1.5em 8px; letter-spacing: .1em; color: #3f3f3f;">即使模型能预测，也能把行动纳入预测，它仍然可能只是学到了一些表面相关性。</p>
+<p class="p" style="margin: 1.5em 8px; letter-spacing: .1em; color: #3f3f3f;">比如模型看到很多视频里，天黑之后路灯亮了，于是学到“天黑”和“路灯亮”经常一起出现。但真正的机制不是“天黑直接点亮路灯”，中间还有电路、控制系统、时间设置、传感器等因素。</p>
+<p class="p" style="margin: 1.5em 8px; letter-spacing: .1em; color: #3f3f3f;">再比如一个医疗模型看到某种症状经常和某种疾病一起出现，就直接把两者绑定起来。但真实问诊里，医生不会只做这种匹配。</p>
+<p class="p" style="margin: 1.5em 8px; letter-spacing: .1em; color: #3f3f3f;">这也让我想到上一篇写医疗问诊时提到的判断逻辑。</p>
+<p class="p" style="margin: 1.5em 8px; letter-spacing: .1em; color: #3f3f3f;">真实医疗判断不是简单地把“症状”和“疾病”做对应，而是在不断追问：这个症状是疾病本身导致的，还是药物副作用？这个检查结果是关键证据，还是偶然相关？如果换一种治疗方案，结果会不会不同？</p>
+<p class="p" style="margin: 1.5em 8px; letter-spacing: .1em; color: #3f3f3f;">这些问题已经不只是预测问题，而是机制问题。</p>
+<p class="p" style="margin: 1.5em 8px; letter-spacing: .1em; color: #3f3f3f;">也就是：</p>
+<p class="p" style="margin: 1.5em 8px; letter-spacing: .1em; color: #3f3f3f;">为什么会这样？</p>
+<p class="p" style="margin: 1.5em 8px; letter-spacing: .1em; color: #3f3f3f;">换个条件还成立吗？</p>
+<p class="p" style="margin: 1.5em 8px; letter-spacing: .1em; color: #3f3f3f;">如果我干预其中一个变量，结果会不会改变？</p>
+<p class="p" style="margin: 1.5em 8px; letter-spacing: .1em; color: #3f3f3f;">这时，因果世界模型就可以作为一个值得注意的方向出现。</p>
+<p class="p" style="margin: 1.5em 8px; letter-spacing: .1em; color: #3f3f3f;">它关心的不是让模型生成一个“看起来合理”的世界，而是让模型理解变化背后的机制：什么导致了什么，干预一个变量会怎样，换个环境以后规律是否还能保持。</p>
+<p class="p" style="margin: 1.5em 8px; letter-spacing: .1em; color: #3f3f3f;">不过这里也要克制一点。</p>
+<p class="p" style="margin: 1.5em 8px; letter-spacing: .1em; color: #3f3f3f;">我不想把因果世界模型说成世界模型的唯一答案，也不想说它已经解决了智能体问题。更准确的说法是：因果提醒我们，真实世界里很多问题不能只靠相关性预测。</p>
+<p class="p" style="margin: 1.5em 8px; letter-spacing: .1em; color: #3f3f3f;">对于只负责生成内容的模型来说，“看起来合理”可能已经够用了。</p>
+<p class="p" style="margin: 1.5em 8px; letter-spacing: .1em; color: #3f3f3f;">但对于要进入医疗、机器人、自动驾驶等场景的系统来说，“看起来合理”远远不够。它还要知道哪些关系是稳定的，哪些只是巧合；哪些动作真的改变了结果，哪些只是和结果同时出现。</p>
+<p class="p" style="margin: 1.5em 8px; letter-spacing: .1em; color: #3f3f3f;">这也是为什么因果会在世界模型讨论里被重新提起。</p>
+<p class="p" style="margin: 1.5em 8px; letter-spacing: .1em; color: #3f3f3f;">因为真实世界不是只有相关性，还有干预、反事实和迁移。</p>
+<p class="p" style="margin: 1.5em 8px; letter-spacing: .1em; color: #3f3f3f;">一个模型如果只学会了表面规律，环境稍微变化，就可能失效。一个模型如果能更接近机制，它才更有机会在新环境里保持可靠。</p>
+<p class="p" style="margin: 1.5em 8px; letter-spacing: .1em; color: #3f3f3f;"><img class="article-img" src="imgs/03-framework-predict-act-mechanism.png" alt="世界模型的三层问题：预测、行动、机制" style="display: block; width: 100%; margin: 1.5em auto; border-radius: 8px;"></p>
+<hr class="hr" style="border: none; height: 1px; margin: 2.6em 8px 0.6em; background: linear-gradient(to right, rgba(15, 76, 129, 0), rgba(15, 76, 129, 0.12), rgba(15, 76, 129, 0));"><h2 class="h2" data-heading="true" style="display: block; margin: 3.4em 8px 1.8em; padding: 0.72em 1em 0.72em 0.9em; color: #0F4C81; background: #ffffff; font-weight: bold; text-align: left; border-left: 7px solid #0F4C81; border-radius: 0 8px 8px 0; font-size: calc(16px * 1.18); line-height: 1.45; box-shadow: 0 4px 12px rgba(15, 76, 129, 0.08); box-sizing: border-box;">05 世界模型不是答案，而是一张地图</h2>
+<p class="p" style="margin: 1.5em 8px; letter-spacing: .1em; color: #3f3f3f;">所以回到最开始的问题：世界模型到底是什么？</p>
+<p class="p" style="margin: 1.5em 8px; letter-spacing: .1em; color: #3f3f3f;">我现在不会把它理解成一个标准答案。</p>
+<p class="p" style="margin: 1.5em 8px; letter-spacing: .1em; color: #3f3f3f;">它更像一张地图。</p>
+<p class="p" style="margin: 1.5em 8px; letter-spacing: .1em; color: #3f3f3f;">在这张地图上，视频生成、3D 生成、机器人、智能体、因果学习，可能都站在不同位置。但它们靠近的是同一个大问题：</p>
+<p class="p" style="margin: 1.5em 8px; letter-spacing: .1em; color: #3f3f3f;"><strong style="color: #0F4C81; font-weight: bold; font-size: inherit; text-decoration: underline; text-decoration-color: rgba(237,179,159,.72); text-decoration-thickness: .18em; text-underline-offset: .18em;">AI 如何在内部建立一个关于世界变化的模型？</strong></p>
+<p class="p" style="margin: 1.5em 8px; letter-spacing: .1em; color: #3f3f3f;">有些方向先从预测开始，关心世界接下来会怎样。</p>
+<p class="p" style="margin: 1.5em 8px; letter-spacing: .1em; color: #3f3f3f;">有些方向进一步放入行动，关心如果我做了什么，世界会怎样变。</p>
+<p class="p" style="margin: 1.5em 8px; letter-spacing: .1em; color: #3f3f3f;">还有一些方向继续追问机制，关心为什么会这样，换个环境是否仍然成立。</p>
+<p class="p" style="margin: 1.5em 8px; letter-spacing: .1em; color: #3f3f3f;">这三个不是学术上的三大学派，而是我觉得更适合普通读者理解世界模型的三个问题层次：</p>
+<p class="p" style="margin: 1.5em 8px; letter-spacing: .1em; color: #3f3f3f;">预测：世界接下来会怎样？</p>
+<p class="p" style="margin: 1.5em 8px; letter-spacing: .1em; color: #3f3f3f;">行动：如果我介入，世界会怎样变化？</p>
+<p class="p" style="margin: 1.5em 8px; letter-spacing: .1em; color: #3f3f3f;">机制：为什么会这样，换个环境还成立吗？</p>
+<p class="p" style="margin: 1.5em 8px; letter-spacing: .1em; color: #3f3f3f;">对学习者来说，重要的不是马上判断哪条路线会赢，也不是把所有新名词都背下来。</p>
+<p class="p" style="margin: 1.5em 8px; letter-spacing: .1em; color: #3f3f3f;">更重要的是先知道：当别人说“世界模型”时，他可能在谈不同层次的问题。</p>
+<p class="p" style="margin: 1.5em 8px; letter-spacing: .1em; color: #3f3f3f;">他可能在谈生成一个连续世界。</p>
+<p class="p" style="margin: 1.5em 8px; letter-spacing: .1em; color: #3f3f3f;">也可能在谈智能体如何预测动作后果。</p>
+<p class="p" style="margin: 1.5em 8px; letter-spacing: .1em; color: #3f3f3f;">还可能在谈模型如何理解变化背后的因果机制。</p>
+<p class="p" style="margin: 1.5em 8px; letter-spacing: .1em; color: #3f3f3f;">LLM 已经证明，AI 可以在语言和代码里表现出很强的能力。但如果 AI 继续走向现实任务，它迟早要面对一个更复杂的问题：</p>
+<p class="p" style="margin: 1.5em 8px; letter-spacing: .1em; color: #3f3f3f;">世界不是用来说的。</p>
+<p class="p" style="margin: 1.5em 8px; letter-spacing: .1em; color: #3f3f3f;">世界是会变化的，也是可以被行动改变的。</p>
+<p class="p" style="margin: 1.5em 8px; letter-spacing: .1em; color: #3f3f3f;">当 AI 从“会说”走向“会做”，世界模型就不再只是一个研究名词，而会变成理解下一代 AI 产品形态的一把钥匙。</p>
+<hr>
+<p class="ref-title" style="margin: 2.2em 8px .7em; letter-spacing: .08em; color: #6b7280; font-size: 14px;"><strong style="font-size: inherit; text-decoration-color: rgba(237,179,159,.72); text-decoration-thickness: .18em; text-underline-offset: .18em; color: #6b7280; text-decoration: none; font-weight: 700;">参考资料</strong></p><ol class="ref-list" style="margin: .8em 8px 1.5em; padding-left: 1.35em; color: #6b7280; letter-spacing: .03em; font-size: 13px; line-height: 1.8;">
+<li style="margin: .58em 0;">David Ha, Jürgen Schmidhuber, <a href="https://arxiv.org/abs/1803.10122" style="text-decoration: underline; color: #0F4C81; text-decoration-color: rgba(15,76,129,.36); text-underline-offset: .18em;">World Models</a>, 2018. 用来理解“世界模型”在强化学习和智能体语境中的经典起点。</li>
+<li style="margin: .58em 0;">OpenAI, <a href="https://openai.com/index/video-generation-models-as-world-simulators/" style="text-decoration: underline; color: #0F4C81; text-decoration-color: rgba(15,76,129,.36); text-underline-offset: .18em;">Video generation models as world simulators</a>, 2024. 对应文中“视频生成为什么也会被放进世界模型讨论”的部分。</li>
+<li style="margin: .58em 0;">Google DeepMind, <a href="https://deepmind.google/blog/genie-2-a-large-scale-foundation-world-model/" style="text-decoration: underline; color: #0F4C81; text-decoration-color: rgba(15,76,129,.36); text-underline-offset: .18em;">Genie 2: A large-scale foundation world model</a>, 2024. 对应文中“可交互 3D 环境、具身智能、智能体训练”的部分。</li>
+<li style="margin: .58em 0;">Google DeepMind, <a href="https://deepmind.google/blog/genie-3-a-new-frontier-for-world-models/" style="text-decoration: underline; color: #0F4C81; text-decoration-color: rgba(15,76,129,.36); text-underline-offset: .18em;">Genie 3: A new frontier for world models</a>, 2025. 对应文中“世界模型要预测环境如何演化，以及行动会怎样影响环境”的表述。</li>
+<li style="margin: .58em 0;">Meta AI, <a href="https://ai.meta.com/blog/v-jepa-yann-lecun-ai-model-video-joint-embedding-predictive-architecture/" style="text-decoration: underline; color: #0F4C81; text-decoration-color: rgba(15,76,129,.36); text-underline-offset: .18em;">V-JEPA: The next step toward advanced machine intelligence</a>, 2024. 对应文中 JEPA 作为“预测式世界理解”相关方向的提及。</li>
+<li style="margin: .58em 0;">Judea Pearl, Dana Mackenzie, <a href="http://bayes.cs.ucla.edu/WHY/" style="text-decoration: underline; color: #0F4C81; text-decoration-color: rgba(15,76,129,.36); text-underline-offset: .18em;"><em>The Book of Why</em></a>, 2018. 对应文中“相关性、干预、反事实”这组因果理解。</li>
+<li style="margin: .58em 0;">Bernhard Schölkopf et al., <a href="https://arxiv.org/abs/2102.11107" style="text-decoration: underline; color: #0F4C81; text-decoration-color: rgba(15,76,129,.36); text-underline-offset: .18em;">Towards Causal Representation Learning</a>, 2021. 对应文中“因果、迁移、泛化和机制理解”的部分。</li>
+<li style="margin: .58em 0;">Biwei Huang et al., <a href="https://arxiv.org/abs/1903.01672" style="text-decoration: underline; color: #0F4C81; text-decoration-color: rgba(15,76,129,.36); text-underline-offset: .18em;">Causal Discovery from Heterogeneous/Nonstationary Data</a>, 2019. 对应文中“环境变化、机制变化、不能只靠表面相关性”的背景。</li>
+</ol>
+</td></tr></tbody></table>
+  </div>
+</body>
+</html>

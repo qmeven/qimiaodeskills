@@ -1,0 +1,279 @@
+/**
+ * MD 优雅主题 (优化版)
+ * 优化颜色方案和排版效果
+ */
+
+/* ==================== 基础变量 ==================== */
+:root {
+  --md-primary-color: #3498db;
+  --md-secondary-color: #2ecc71;
+  --md-text-color: #333;
+  --md-bg-color: #fff;
+  --md-light-bg: #f9f9f9;
+  --md-border-color: #e0e0e0;
+  --md-code-bg: #f5f5f5;
+  --md-quote-color: #666;
+  --md-link-color: #3498db;
+  --md-font-size: 16px;
+  --md-line-height: 1.6;
+}
+
+/* ==================== 整体布局 ==================== */
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  font-size: var(--md-font-size);
+  line-height: var(--md-line-height);
+  color: var(--md-text-color);
+  background-color: var(--md-bg-color);
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* ==================== 标题样式 ==================== */
+h1 {
+  font-size: 28px;
+  font-weight: 700;
+  color: #2c3e50;
+  margin-top: 1.5em;
+  margin-bottom: 1em;
+  padding-bottom: 0.5em;
+  border-bottom: 2px solid var(--md-primary-color);
+  text-align: center;
+}
+
+h2 {
+  font-size: 24px;
+  font-weight: 600;
+  color: #34495e;
+  margin-top: 1.5em;
+  margin-bottom: 0.8em;
+  padding-left: 12px;
+  border-left: 4px solid var(--md-primary-color);
+}
+
+h3 {
+  font-size: 20px;
+  font-weight: 600;
+  color: #555;
+  margin-top: 1.2em;
+  margin-bottom: 0.6em;
+  padding-left: 8px;
+  border-left: 3px solid var(--md-secondary-color);
+}
+
+/* ==================== 段落 ==================== */
+p {
+  margin-bottom: 1em;
+  text-align: justify;
+  color: var(--md-text-color);
+}
+
+/* ==================== 引用块 ==================== */
+blockquote {
+  font-style: italic;
+  padding: 1em 1.5em;
+  margin: 1em 0;
+  border-left: 4px solid var(--md-primary-color);
+  border-radius: 0 8px 8px 0;
+  background-color: var(--md-light-bg);
+  color: var(--md-quote-color);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+blockquote p {
+  margin-bottom: 0.5em;
+}
+
+/* ==================== 代码块 ==================== */
+pre.code__pre,
+.hljs.code__pre {
+  background-color: var(--md-code-bg);
+  border: 1px solid var(--md-border-color);
+  border-radius: 8px;
+  padding: 15px;
+  margin: 1em 0;
+  overflow-x: auto;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  position: relative;
+  white-space: pre;
+  word-wrap: normal;
+  max-width: 100%;
+}
+
+/* 为ASCII艺术图添加特殊样式 */
+pre.code__pre code,
+.hljs.code__pre code {
+  display: block;
+  min-width: max-content;
+}
+
+pre.code__pre::before,
+.hljs.code__pre::before {
+  content: '';
+  position: absolute;
+  top: 8px;
+  left: 12px;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: #ff5f56;
+  box-shadow: 16px 0 0 #ffbd2e, 32px 0 0 #27c93f;
+}
+
+pre.code__pre > code,
+.hljs.code__pre > code {
+  font-family: 'Fira Code', Menlo, Operator Mono, Consolas, Monaco, monospace;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #333;
+  display: block;
+  margin-top: 8px;
+}
+
+/* ==================== 行内代码 ==================== */
+code {
+  font-family: 'Fira Code', Menlo, Operator Mono, Consolas, Monaco, monospace;
+  font-size: 0.9em;
+  background-color: #f0f0f0;
+  padding: 2px 4px;
+  border-radius: 4px;
+  color: #e74c3c;
+}
+
+/* ==================== 图片 ==================== */
+img {
+  max-width: 100%;
+  height: auto;
+  margin: 1.5em auto;
+  display: block;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+figcaption,
+.md-figcaption {
+  text-align: center;
+  color: #888;
+  font-size: 0.9em;
+  margin-top: 0.5em;
+  margin-bottom: 1em;
+}
+
+/* ==================== 列表 ==================== */
+ul {
+  list-style: none;
+  padding-left: 1.5em;
+  margin: 1em 0;
+}
+
+ol {
+  padding-left: 1.8em;
+  margin: 1em 0;
+}
+
+li {
+  margin: 0.5em 0;
+  position: relative;
+}
+
+ul li::before {
+  content: '•';
+  color: var(--md-primary-color);
+  font-weight: bold;
+  position: absolute;
+  left: -1em;
+}
+
+/* ==================== 分隔线 ==================== */
+hr {
+  height: 1px;
+  border: none;
+  margin: 2em 0;
+  background: linear-gradient(to right, rgba(0, 0, 0, 0), var(--md-primary-color), rgba(0, 0, 0, 0));
+}
+
+/* ==================== 链接 ==================== */
+a {
+  color: var(--md-link-color);
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: #2980b9;
+  text-decoration: underline;
+}
+
+/* ==================== 强调 ==================== */
+strong {
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+em {
+  font-style: italic;
+  color: #7f8c8d;
+}
+
+/* ==================== 表格 ==================== */
+table {
+  border-collapse: collapse;
+  width: 100%;
+  margin: 1.5em 0;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+th {
+  background-color: var(--md-primary-color);
+  color: white;
+  padding: 12px;
+  text-align: left;
+  font-weight: 600;
+}
+
+td {
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--md-border-color);
+}
+
+tr:hover {
+  background-color: var(--md-light-bg);
+}
+
+/* ==================== 声明块 ==================== */
+.disclaimer {
+  background-color: #f8f9fa;
+  border: 1px solid #e9ecef;
+  border-radius: 8px;
+  padding: 1em;
+  margin: 1.5em 0;
+  font-size: 0.9em;
+  color: #6c757d;
+}
+
+/* ==================== 响应式设计 ==================== */
+@media (max-width: 768px) {
+  body {
+    padding: 15px;
+  }
+  
+  h1 {
+    font-size: 24px;
+  }
+  
+  h2 {
+    font-size: 20px;
+  }
+  
+  h3 {
+    font-size: 18px;
+  }
+  
+  pre.code__pre,
+  .hljs.code__pre {
+    padding: 12px;
+  }
+}

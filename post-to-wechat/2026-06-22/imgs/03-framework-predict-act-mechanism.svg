@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#243447" flood-opacity="0.13"/>
+    </filter>
+    <marker id="arrow" markerWidth="16" markerHeight="16" refX="12" refY="8" orient="auto">
+      <path d="M0,0 L14,8 L0,16 Z" fill="#536271"/>
+    </marker>
+    <style>
+      .title{font:800 50px "Microsoft YaHei","PingFang SC",sans-serif;fill:#243447}
+      .note{font:500 26px "Microsoft YaHei","PingFang SC",sans-serif;fill:#536271}
+      .layer{font:800 40px "Microsoft YaHei","PingFang SC",sans-serif;fill:#243447}
+      .question{font:600 28px "Microsoft YaHei","PingFang SC",sans-serif;fill:#243447}
+      .small{font:500 23px "Microsoft YaHei","PingFang SC",sans-serif;fill:#536271}
+      .arrow{stroke:#536271;stroke-width:7;stroke-linecap:round;fill:none;marker-end:url(#arrow)}
+    </style>
+  </defs>
+
+  <rect width="1600" height="900" fill="#F7F3EA"/>
+  <circle cx="150" cy="160" r="58" fill="#4A7BA7" opacity=".14"/>
+  <circle cx="1420" cy="160" r="68" fill="#D9A441" opacity=".18"/>
+  <circle cx="1390" cy="760" r="84" fill="#73A580" opacity=".13"/>
+
+  <text x="800" y="72" text-anchor="middle" class="title">世界模型的三层问题</text>
+  <text x="800" y="118" text-anchor="middle" class="note">这不是三大学派，而是理解它时可以抓住的三个层次</text>
+
+  <g filter="url(#shadow)">
+    <rect x="260" y="640" width="1080" height="145" rx="34" fill="#EAF2FA" stroke="#243447" stroke-width="4"/>
+    <circle cx="350" cy="713" r="45" fill="#4A7BA7"/>
+    <text x="350" y="727" text-anchor="middle" class="layer" fill="#FFFFFF">1</text>
+    <text x="445" y="700" class="layer">预测</text>
+    <text x="445" y="747" class="question">世界接下来会怎样？</text>
+    <path d="M1120 710 L1200 710" class="arrow"/>
+    <rect x="1230" y="675" width="58" height="58" rx="12" fill="#FFFFFF" stroke="#243447" stroke-width="4"/>
+    <path d="M1245 710 L1278 687 L1278 733 Z" fill="#4A7BA7"/>
+  </g>
+
+  <path class="arrow" d="M800 630 L800 560"/>
+
+  <g filter="url(#shadow)">
+    <rect x="260" y="395" width="1080" height="145" rx="34" fill="#F9E7DD" stroke="#243447" stroke-width="4"/>
+    <circle cx="350" cy="468" r="45" fill="#E07A5F"/>
+    <text x="350" y="482" text-anchor="middle" class="layer" fill="#FFFFFF">2</text>
+    <text x="445" y="455" class="layer">行动</text>
+    <text x="445" y="502" class="question">如果我介入，世界会怎样变化？</text>
+    <path d="M1130 468 C1170 432 1218 431 1260 468" stroke="#E07A5F" stroke-width="7" stroke-linecap="round" fill="none" marker-end="url(#arrow)"/>
+    <circle cx="1220" cy="468" r="34" fill="#FFFFFF" stroke="#243447" stroke-width="4"/>
+    <path d="M1207 475 L1218 451 L1235 481" stroke="#E07A5F" stroke-width="7" stroke-linecap="round" fill="none"/>
+  </g>
+
+  <path class="arrow" d="M800 385 L800 315"/>
+
+  <g filter="url(#shadow)">
+    <rect x="260" y="150" width="1080" height="145" rx="34" fill="#FFF0BF" stroke="#243447" stroke-width="4"/>
+    <circle cx="350" cy="223" r="45" fill="#D9A441"/>
+    <text x="350" y="237" text-anchor="middle" class="layer">3</text>
+    <text x="445" y="210" class="layer">机制</text>
+    <text x="445" y="257" class="question">为什么会这样，换个环境还成立吗？</text>
+    <g transform="translate(1135 185)">
+      <circle cx="0" cy="40" r="18" fill="#FFFFFF" stroke="#243447" stroke-width="4"/>
+      <circle cx="75" cy="0" r="18" fill="#FFFFFF" stroke="#243447" stroke-width="4"/>
+      <circle cx="150" cy="44" r="18" fill="#FFFFFF" stroke="#243447" stroke-width="4"/>
+      <path d="M18 35 L58 10 M93 10 L132 36" stroke="#D9A441" stroke-width="7" stroke-linecap="round"/>
+      <rect x="32" y="70" width="92" height="50" rx="12" fill="#FFFFFF" stroke="#243447" stroke-width="4"/>
+      <path d="M78 82 L78 108 M65 95 L91 95" stroke="#73A580" stroke-width="7" stroke-linecap="round"/>
+    </g>
+  </g>
+
+  <rect x="565" y="815" width="470" height="58" rx="29" fill="#FFFFFF" stroke="#243447" stroke-width="3"/>
+  <text x="800" y="853" text-anchor="middle" class="small">关键词：预测 / 行动 / 机制</text>
+</svg>

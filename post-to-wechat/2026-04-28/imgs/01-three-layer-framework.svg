@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <rect width="1200" height="675" fill="#faf9f5"/>
+
+  <text x="80" y="92" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="44" font-weight="700" fill="#17212b">医疗 AI 产品的三层问题</text>
+  <text x="80" y="134" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="22" fill="#5f6f7f">从信息输入，到安全判断，再到真实运转</text>
+
+  <g transform="translate(80 184)">
+    <rect x="0" y="0" width="1040" height="118" rx="24" fill="#fffdf8"/>
+    <rect x="0" y="0" width="12" height="118" rx="6" fill="#edb39f"/>
+    <text x="42" y="52" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="34" font-weight="700" fill="#0f4c81">信息层</text>
+    <text x="216" y="46" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="28" font-weight="700" fill="#17212b">输入什么</text>
+    <text x="216" y="86" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="22" fill="#4d5a66">知识存储、语音转写、病历结构化</text>
+    <text x="690" y="74" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="22" fill="#0f4c81">知识库 / 病历 / 语音</text>
+  </g>
+
+  <g transform="translate(80 332)">
+    <rect x="0" y="0" width="1040" height="118" rx="24" fill="#ffffff"/>
+    <rect x="0" y="0" width="12" height="118" rx="6" fill="#edb39f"/>
+    <text x="42" y="52" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="34" font-weight="700" fill="#0f4c81">决策层</text>
+    <text x="216" y="46" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="28" font-weight="700" fill="#17212b">怎么判断</text>
+    <text x="216" y="86" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="22" fill="#4d5a66">冲突裁决、不确定性处理、风险拦截</text>
+    <text x="690" y="74" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="22" fill="#0f4c81">问诊流程 / 安全边界</text>
+  </g>
+
+  <g transform="translate(80 480)">
+    <rect x="0" y="0" width="1040" height="118" rx="24" fill="#fffdf8"/>
+    <rect x="0" y="0" width="12" height="118" rx="6" fill="#edb39f"/>
+    <text x="42" y="52" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="34" font-weight="700" fill="#0f4c81">业务层</text>
+    <text x="216" y="46" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="28" font-weight="700" fill="#17212b">怎么活下去</text>
+    <text x="216" y="86" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="22" fill="#4d5a66">持续运营、商业闭环、数据合规</text>
+    <text x="690" y="74" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="22" fill="#0f4c81">慢病管理 / 合规 / 闭环</text>
+  </g>
+
+  <text x="80" y="638" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif" font-size="22" fill="#4d5a66">信息层是基础，但单独一层不足以支撑产品落地。</text>
+</svg>

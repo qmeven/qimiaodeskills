@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FFF7EA"/><stop offset="100%" stop-color="#F4EEE4"/></linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="15" stdDeviation="18" flood-color="#7A4A13" flood-opacity="0.15"/></filter>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M2 2 L10 6 L2 10 Z" fill="#C65A2E"/></marker>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <circle cx="1010" cy="95" r="160" fill="#F4A261" opacity="0.18"/>
+  <circle cx="155" cy="585" r="190" fill="#0F766E" opacity="0.10"/>
+  <text x="78" y="78" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="38" font-weight="800" fill="#3A2A18">责任链不是一句“AI 生成”</text>
+  <text x="78" y="119" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="21" fill="#786653">它需要把孤立内容重新接回后台记录</text>
+  <g transform="translate(150 185)">
+    <circle cx="450" cy="190" r="158" fill="#FFFFFF" filter="url(#shadow)"/>
+    <circle cx="450" cy="190" r="95" fill="#FFF0DC"/>
+    <text x="450" y="174" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="28" font-weight="900" fill="#C65A2E">暗水印</text>
+    <text x="450" y="213" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="19" fill="#786653">隐形连接线</text>
+    <g filter="url(#shadow)"><rect x="0" y="120" width="190" height="140" rx="26" fill="#FFFFFF"/><text x="95" y="176" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="24" font-weight="800" fill="#C65A2E">发起</text><text x="95" y="215" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="17" fill="#786653">账号 / 输入</text></g>
+    <g filter="url(#shadow)"><rect x="705" y="120" width="190" height="140" rx="26" fill="#FFFFFF"/><text x="800" y="176" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="24" font-weight="800" fill="#C65A2E">确认</text><text x="800" y="215" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="17" fill="#786653">审核 / 发布</text></g>
+    <g filter="url(#shadow)"><rect x="352" y="-45" width="196" height="132" rx="26" fill="#FFFFFF"/><text x="450" y="8" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="24" font-weight="800" fill="#C65A2E">生成</text><text x="450" y="46" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="17" fill="#786653">模型 / 版本</text></g>
+    <g filter="url(#shadow)"><rect x="352" y="248" width="196" height="132" rx="26" fill="#FFFFFF"/><text x="450" y="302" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="24" font-weight="800" fill="#C65A2E">修改</text><text x="450" y="340" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="17" fill="#786653">差异 / 留痕</text></g>
+    <path d="M195 190 C250 105, 330 52, 424 25" fill="none" stroke="#C65A2E" stroke-width="4" stroke-linecap="round" marker-end="url(#arrow)"/>
+    <path d="M475 25 C592 40, 692 85, 760 146" fill="none" stroke="#C65A2E" stroke-width="4" stroke-linecap="round" marker-end="url(#arrow)"/>
+    <path d="M760 234 C690 292, 592 312, 548 314" fill="none" stroke="#C65A2E" stroke-width="4" stroke-linecap="round" marker-end="url(#arrow)"/>
+    <path d="M352 314 C265 310, 208 271, 185 220" fill="none" stroke="#C65A2E" stroke-width="4" stroke-linecap="round" marker-end="url(#arrow)"/>
+  </g>
+  <g transform="translate(184 625)"><rect x="0" y="-42" width="832" height="70" rx="35" fill="#264653"/><text x="416" y="3" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="25" font-weight="900" fill="#FFFFFF">AI 可以辅助生成，但不能代替系统承担责任</text></g>
+</svg>

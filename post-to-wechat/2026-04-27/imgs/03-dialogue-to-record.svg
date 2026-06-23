@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <rect width="1200" height="675" fill="#fbfaf6"/>
+  <text x="80" y="90" font-family="Microsoft YaHei, PingFang SC, Arial" font-size="34" font-weight="700" fill="#17212b">从诊室对话到病历：不是转写，是裁决</text>
+  <g transform="translate(80 150)">
+    <rect x="0" y="0" width="300" height="370" rx="22" fill="#e4f1f6" stroke="#17212b" stroke-width="3"/>
+    <text x="34" y="55" font-family="Microsoft YaHei, PingFang SC, Arial" font-size="26" font-weight="700" fill="#17212b">混合声音</text>
+    <text x="34" y="110" font-family="Microsoft YaHei, PingFang SC, Arial" font-size="22" fill="#344451">患者：一直头疼</text>
+    <text x="34" y="155" font-family="Microsoft YaHei, PingFang SC, Arial" font-size="22" fill="#344451">家属：没休息好</text>
+    <text x="34" y="200" font-family="Microsoft YaHei, PingFang SC, Arial" font-size="22" fill="#344451">医生：这里疼吗</text>
+    <text x="34" y="245" font-family="Microsoft YaHei, PingFang SC, Arial" font-size="22" fill="#344451">护士：先开 CT</text>
+    <text x="34" y="315" font-family="Microsoft YaHei, PingFang SC, Arial" font-size="20" fill="#2b6d88">问题：听得太多</text>
+  </g>
+  <path d="M410 335 H515" stroke="#17212b" stroke-width="6" stroke-linecap="round"/>
+  <path d="M495 315 L525 335 L495 355" fill="none" stroke="#17212b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="translate(540 150)">
+    <rect x="0" y="0" width="250" height="370" rx="22" fill="#fff1d6" stroke="#17212b" stroke-width="3"/>
+    <text x="34" y="55" font-family="Microsoft YaHei, PingFang SC, Arial" font-size="26" font-weight="700" fill="#17212b">三层处理</text>
+    <rect x="34" y="92" width="182" height="58" rx="12" fill="#ffffff"/>
+    <text x="58" y="129" font-family="Microsoft YaHei, PingFang SC, Arial" font-size="21" fill="#17212b">说话人分离</text>
+    <rect x="34" y="178" width="182" height="58" rx="12" fill="#ffffff"/>
+    <text x="58" y="215" font-family="Microsoft YaHei, PingFang SC, Arial" font-size="21" fill="#17212b">权重判断</text>
+    <rect x="34" y="264" width="182" height="58" rx="12" fill="#ffffff"/>
+    <text x="58" y="301" font-family="Microsoft YaHei, PingFang SC, Arial" font-size="21" fill="#17212b">医学表达</text>
+  </g>
+  <path d="M820 335 H925" stroke="#17212b" stroke-width="6" stroke-linecap="round"/>
+  <path d="M905 315 L935 335 L905 355" fill="none" stroke="#17212b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="translate(950 150)">
+    <rect x="0" y="0" width="170" height="370" rx="22" fill="#dceee6" stroke="#17212b" stroke-width="3"/>
+    <text x="32" y="55" font-family="Microsoft YaHei, PingFang SC, Arial" font-size="26" font-weight="700" fill="#17212b">病历草稿</text>
+    <text x="32" y="110" font-family="Microsoft YaHei, PingFang SC, Arial" font-size="20" fill="#344451">主诉</text>
+    <text x="32" y="155" font-family="Microsoft YaHei, PingFang SC, Arial" font-size="20" fill="#344451">现病史</text>
+    <text x="32" y="200" font-family="Microsoft YaHei, PingFang SC, Arial" font-size="20" fill="#344451">体格检查</text>
+    <text x="32" y="245" font-family="Microsoft YaHei, PingFang SC, Arial" font-size="20" fill="#b54d4a">冲突高亮</text>
+    <text x="32" y="290" font-family="Microsoft YaHei, PingFang SC, Arial" font-size="20" fill="#236b52">引用回溯</text>
+  </g>
+  <text x="80" y="600" font-family="Microsoft YaHei, PingFang SC, Arial" font-size="23" fill="#17212b">AI 的角色：压缩重复劳动，把不确定性留给医生确认。</text>
+</svg>

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F6EFE6"/>
+      <stop offset="52%" stop-color="#FFF9F0"/>
+      <stop offset="100%" stop-color="#E7F3EE"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#FFF3DE"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E76F51"/>
+      <stop offset="100%" stop-color="#0F766E"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="24" flood-color="#5A3B22" flood-opacity="0.16"/>
+    </filter>
+    <pattern id="dots" width="30" height="30" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="1.2" fill="#A4512A" opacity="0.10"/>
+      <circle cx="20" cy="20" r="0.9" fill="#0F766E" opacity="0.10"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <rect width="1200" height="675" fill="url(#dots)" opacity="0.75"/>
+  <circle cx="1025" cy="115" r="170" fill="#F4A261" opacity="0.20"/>
+  <circle cx="190" cy="605" r="220" fill="#2A9D8F" opacity="0.16"/>
+  <g filter="url(#shadow)">
+    <rect x="118" y="110" width="964" height="455" rx="34" fill="url(#card)"/>
+  </g>
+  <g transform="translate(150 145)">
+    <rect x="0" y="0" width="116" height="38" rx="19" fill="#0F766E" opacity="0.13"/>
+    <text x="58" y="25" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="18" fill="#0F766E" font-weight="700">AI 治理</text>
+    <text x="0" y="112" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="54" font-weight="800" fill="#2B2118">从暗水印到</text>
+    <text x="0" y="184" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="62" font-weight="900" fill="#C65A2E">责任链</text>
+    <text x="2" y="244" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="28" fill="#5E5042">为什么内容需要一张「隐形身份证」？</text>
+    <line x1="0" y1="286" x2="430" y2="286" stroke="url(#accent)" stroke-width="5" stroke-linecap="round" opacity="0.55"/>
+    <text x="0" y="332" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="23" fill="#6D5A48">不是防截图的神话，而是内容可追溯的起点</text>
+  </g>
+  <g transform="translate(730 165)">
+    <rect x="0" y="20" width="250" height="330" rx="30" fill="#264653"/>
+    <rect x="24" y="58" width="202" height="232" rx="18" fill="#FFF7E8"/>
+    <circle cx="125" cy="318" r="13" fill="#FFF7E8" opacity="0.9"/>
+    <g opacity="0.95">
+      <rect x="55" y="96" width="140" height="16" rx="8" fill="#E76F51" opacity="0.26"/>
+      <rect x="55" y="130" width="110" height="14" rx="7" fill="#2A9D8F" opacity="0.24"/>
+      <rect x="55" y="162" width="150" height="14" rx="7" fill="#F4A261" opacity="0.25"/>
+    </g>
+    <path d="M71 238 C98 205, 149 207, 177 238 C150 273, 100 273, 71 238Z" fill="#FFFFFF" stroke="#E76F51" stroke-width="5"/>
+    <circle cx="124" cy="238" r="22" fill="#0F766E"/>
+    <circle cx="124" cy="238" r="8" fill="#FFFFFF"/>
+    <g font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="14" fill="#0F766E" opacity="0.95">
+      <text x="58" y="372">source</text>
+      <text x="126" y="372">log</text>
+      <text x="176" y="372">audit</text>
+    </g>
+  </g>
+  <g stroke="#C65A2E" stroke-width="3" opacity="0.28">
+    <path d="M650 278 C602 270, 590 314, 548 315" fill="none" stroke-dasharray="7 10"/>
+    <path d="M655 348 C610 370, 596 410, 548 405" fill="none" stroke-dasharray="7 10"/>
+  </g>
+</svg>

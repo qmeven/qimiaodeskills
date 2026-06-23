@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <rect width="1200" height="675" fill="#f7f9f8"/>
+  <text x="80" y="90" font-family="Microsoft YaHei, PingFang SC, Arial" font-size="34" font-weight="700" fill="#17212b">知识库设计的关键：限制可引用范围</text>
+  <g transform="translate(80 145)">
+    <rect x="0" y="0" width="480" height="430" rx="24" fill="#ffffff" stroke="#17212b" stroke-width="3"/>
+    <text x="38" y="55" font-family="Microsoft YaHei, PingFang SC, Arial" font-size="25" font-weight="700" fill="#b54d4a">按字符数切分</text>
+    <rect x="38" y="95" width="404" height="70" rx="12" fill="#f8dedb"/>
+    <text x="60" y="138" font-family="Microsoft YaHei, PingFang SC, Arial" font-size="22" fill="#17212b">适应症 + 禁忌症混在一起</text>
+    <rect x="38" y="185" width="404" height="70" rx="12" fill="#f8dedb"/>
+    <text x="60" y="228" font-family="Microsoft YaHei, PingFang SC, Arial" font-size="22" fill="#17212b">成人剂量 + 儿童剂量混在一起</text>
+    <path d="M85 310 C160 260, 270 380, 395 315" fill="none" stroke="#b54d4a" stroke-width="6" stroke-linecap="round"/>
+    <text x="80" y="370" font-family="Microsoft YaHei, PingFang SC, Arial" font-size="23" fill="#b54d4a">检索带入噪声，模型更容易自信地错</text>
+  </g>
+  <g transform="translate(640 145)">
+    <rect x="0" y="0" width="480" height="430" rx="24" fill="#ffffff" stroke="#17212b" stroke-width="3"/>
+    <text x="38" y="55" font-family="Microsoft YaHei, PingFang SC, Arial" font-size="25" font-weight="700" fill="#236b52">按语义结构切分</text>
+    <rect x="38" y="95" width="185" height="85" rx="14" fill="#dceee6"/>
+    <text x="70" y="145" font-family="Microsoft YaHei, PingFang SC, Arial" font-size="22" fill="#17212b">适应症</text>
+    <rect x="255" y="95" width="185" height="85" rx="14" fill="#fff1d6"/>
+    <text x="287" y="145" font-family="Microsoft YaHei, PingFang SC, Arial" font-size="22" fill="#17212b">禁忌症</text>
+    <rect x="38" y="210" width="185" height="85" rx="14" fill="#e4f1f6"/>
+    <text x="70" y="260" font-family="Microsoft YaHei, PingFang SC, Arial" font-size="22" fill="#17212b">成人剂量</text>
+    <rect x="255" y="210" width="185" height="85" rx="14" fill="#ede7f6"/>
+    <text x="287" y="260" font-family="Microsoft YaHei, PingFang SC, Arial" font-size="22" fill="#17212b">儿童剂量</text>
+    <text x="62" y="370" font-family="Microsoft YaHei, PingFang SC, Arial" font-size="23" fill="#236b52">让模型只在正确边界内推理</text>
+  </g>
+</svg>

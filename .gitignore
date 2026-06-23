@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+
+# Local caches and generated files
+tmp/
+.npm-cache/
+.codex/tmp_pdf_deps/
+__pycache__/
+*.pyc
+
+# Local-only credentials and machine state
+*.env
+.env
+
+# Git recovery backups
+.git.empty-backup-*/
+
+# OS noise
+.DS_Store
+Thumbs.db

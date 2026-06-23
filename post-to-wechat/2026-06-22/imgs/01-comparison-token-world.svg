@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#243447" flood-opacity="0.12"/>
+    </filter>
+    <marker id="arrow" markerWidth="15" markerHeight="15" refX="11" refY="7.5" orient="auto">
+      <path d="M0,0 L13,7.5 L0,15 Z" fill="#E07A5F"/>
+    </marker>
+    <style>
+      .title{font:800 48px "Microsoft YaHei","PingFang SC",sans-serif;fill:#243447}
+      .note{font:500 26px "Microsoft YaHei","PingFang SC",sans-serif;fill:#536271}
+      .label{font:800 36px "Microsoft YaHei","PingFang SC",sans-serif;fill:#243447}
+      .small{font:600 25px "Microsoft YaHei","PingFang SC",sans-serif;fill:#243447}
+      .tiny{font:500 22px "Microsoft YaHei","PingFang SC",sans-serif;fill:#536271}
+      .arrow{stroke:#E07A5F;stroke-width:7;stroke-linecap:round;fill:none;marker-end:url(#arrow)}
+    </style>
+  </defs>
+
+  <rect width="1600" height="900" fill="#F7F3EA"/>
+  <circle cx="120" cy="126" r="54" fill="#4A7BA7" opacity=".16"/>
+  <circle cx="1490" cy="772" r="80" fill="#73A580" opacity=".16"/>
+
+  <text x="800" y="86" text-anchor="middle" class="title">LLM 擅长语言里的世界，但真实世界不止文本</text>
+  <text x="800" y="132" text-anchor="middle" class="note">从 token 序列，走向空间、时间、动作和反馈</text>
+
+  <g filter="url(#shadow)">
+    <rect x="105" y="190" width="560" height="585" rx="38" fill="#FFFFFF" stroke="#243447" stroke-width="4"/>
+    <rect x="105" y="190" width="560" height="92" rx="38" fill="#DDEBFA"/>
+    <text x="385" y="250" text-anchor="middle" class="label">语言 / 代码</text>
+
+    <rect x="180" y="350" width="180" height="86" rx="20" fill="#EAF2FA" stroke="#243447" stroke-width="4"/>
+    <text x="270" y="404" text-anchor="middle" class="small">Token</text>
+
+    <rect x="405" y="335" width="185" height="115" rx="22" fill="#FFFFFF" stroke="#243447" stroke-width="4"/>
+    <line x1="435" y1="372" x2="562" y2="372" stroke="#4A7BA7" stroke-width="7" stroke-linecap="round"/>
+    <line x1="435" y1="405" x2="525" y2="405" stroke="#4A7BA7" stroke-width="7" stroke-linecap="round"/>
+    <text x="498" y="482" text-anchor="middle" class="tiny">文本 / 文档</text>
+
+    <rect x="205" y="520" width="340" height="135" rx="24" fill="#F7FAFC" stroke="#243447" stroke-width="4"/>
+    <circle cx="235" cy="553" r="9" fill="#E07A5F"/>
+    <circle cx="263" cy="553" r="9" fill="#D9A441"/>
+    <circle cx="291" cy="553" r="9" fill="#73A580"/>
+    <line x1="235" y1="594" x2="508" y2="594" stroke="#4A7BA7" stroke-width="7" stroke-linecap="round"/>
+    <line x1="235" y1="628" x2="418" y2="628" stroke="#4A7BA7" stroke-width="7" stroke-linecap="round"/>
+    <text x="375" y="704" text-anchor="middle" class="tiny">适合被组织成序列</text>
+  </g>
+
+  <path class="arrow" d="M690 475 C760 455 820 455 890 475"/>
+  <rect x="675" y="387" width="250" height="62" rx="31" fill="#F9E7DD" stroke="#E07A5F" stroke-width="3"/>
+  <text x="800" y="427" text-anchor="middle" class="small" fill="#E07A5F">理解变化</text>
+
+  <g filter="url(#shadow)">
+    <rect x="935" y="190" width="560" height="585" rx="38" fill="#FFFFFF" stroke="#243447" stroke-width="4"/>
+    <rect x="935" y="190" width="560" height="92" rx="38" fill="#DFF1E5"/>
+    <text x="1215" y="250" text-anchor="middle" class="label">真实世界</text>
+
+    <g transform="translate(1028 346)">
+      <rect x="0" y="0" width="395" height="260" rx="30" fill="#F7F3EA" stroke="#243447" stroke-width="4"/>
+      <line x1="50" y1="196" x2="345" y2="196" stroke="#73A580" stroke-width="8" stroke-linecap="round"/>
+      <rect x="82" y="92" width="98" height="104" rx="18" fill="#F1D58A" stroke="#243447" stroke-width="4"/>
+      <rect x="238" y="116" width="92" height="80" rx="16" fill="#DDEBFA" stroke="#243447" stroke-width="4"/>
+      <path d="M205 155 C248 110 293 92 350 83" stroke="#E07A5F" stroke-width="8" stroke-linecap="round" fill="none" marker-end="url(#arrow)"/>
+      <circle cx="70" cy="62" r="23" fill="#4A7BA7"/>
+      <path d="M305 48 A42 42 0 1 1 304 47" stroke="#73A580" stroke-width="7" fill="none"/>
+      <text x="197" y="238" text-anchor="middle" class="tiny">状态会随动作和环境改变</text>
+    </g>
+
+    <text x="1045" y="668" class="small">空间</text>
+    <text x="1140" y="668" class="small">时间</text>
+    <text x="1235" y="668" class="small">动作</text>
+    <text x="1330" y="668" class="small">反馈</text>
+    <text x="1136" y="720" class="tiny">还包含很多看不见的隐藏因素</text>
+  </g>
+</svg>

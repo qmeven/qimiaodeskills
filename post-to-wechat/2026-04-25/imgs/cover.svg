@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F3EDE3"/>
+      <stop offset="55%" stop-color="#FBF7F1"/>
+      <stop offset="100%" stop-color="#EEF5EF"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#D96F4A"/>
+      <stop offset="100%" stop-color="#3D7C72"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="24" flood-color="#4D3828" flood-opacity="0.12"/>
+    </filter>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="5" cy="5" r="1.1" fill="#D17A57" opacity="0.14"/>
+      <circle cx="18" cy="18" r="1.1" fill="#4F8A7E" opacity="0.12"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <rect width="1200" height="675" fill="url(#dots)"/>
+  <circle cx="1110" cy="70" r="185" fill="#EEC58D" opacity="0.18"/>
+  <circle cx="120" cy="640" r="230" fill="#B8D5CB" opacity="0.22"/>
+
+  <g filter="url(#cardShadow)">
+    <rect x="92" y="90" width="1016" height="495" rx="36" fill="#FBF7F1"/>
+  </g>
+
+  <g transform="translate(142 132)">
+    <rect x="0" y="0" width="138" height="40" rx="20" fill="#3D7C72" opacity="0.12"/>
+    <text x="69" y="26" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="18" font-weight="700" fill="#3D7C72">慢病管理观察</text>
+
+    <text x="0" y="112" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="54" font-weight="800" fill="#2E241C">从糖尿病到慢阻肺</text>
+    <text x="0" y="188" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="64" font-weight="900" fill="#C45E38">AI正在补上</text>
+    <text x="0" y="260" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="56" font-weight="900" fill="#275F58">慢病管理最缺的一环</text>
+
+    <line x1="0" y1="305" x2="470" y2="305" stroke="url(#line)" stroke-width="5" stroke-linecap="round" opacity="0.65"/>
+
+    <text x="0" y="352" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="24" fill="#6A5A4B">
+      院外过程如何被持续记录、识别变化，并重新接入管理
+    </text>
+
+    <g transform="translate(0 404)">
+      <rect x="0" y="0" width="96" height="34" rx="17" fill="#F5E2D7"/>
+      <text x="48" y="22" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16" font-weight="700" fill="#A65131">糖尿病</text>
+      <rect x="112" y="0" width="96" height="34" rx="17" fill="#DDEEE8"/>
+      <text x="160" y="22" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16" font-weight="700" fill="#2F6A63">慢阻肺</text>
+      <rect x="224" y="0" width="96" height="34" rx="17" fill="#EEE8D7"/>
+      <text x="272" y="22" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16" font-weight="700" fill="#7D6544">帕金森</text>
+    </g>
+  </g>
+
+  <g transform="translate(784 142)">
+    <rect x="0" y="26" width="246" height="332" rx="34" fill="#285B57"/>
+    <rect x="24" y="50" width="198" height="284" rx="24" fill="#FFF8EC"/>
+
+    <g transform="translate(54 88)">
+      <circle cx="38" cy="34" r="32" fill="#EAF5EF"/>
+      <path d="M24 38 C24 16, 52 16, 52 38 C52 58, 38 74, 38 74 C38 74, 24 58, 24 38Z" fill="#D96F4A"/>
+      <path d="M31 38 C34 31, 41 26, 47 24" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
+
+      <circle cx="128" cy="34" r="32" fill="#EFF7F9"/>
+      <path d="M114 22 C107 38, 107 56, 114 70" fill="none" stroke="#2F6A63" stroke-width="8" stroke-linecap="round"/>
+      <path d="M142 22 C149 38, 149 56, 142 70" fill="none" stroke="#2F6A63" stroke-width="8" stroke-linecap="round"/>
+      <path d="M120 43 C126 38, 132 38, 138 43" fill="none" stroke="#D96F4A" stroke-width="4" stroke-linecap="round"/>
+
+      <circle cx="84" cy="136" r="40" fill="#FBEDDD"/>
+      <path d="M54 136 C66 118, 76 154, 88 136 C100 118, 112 154, 124 136" fill="none" stroke="#C45E38" stroke-width="6" stroke-linecap="round"/>
+      <circle cx="84" cy="136" r="7" fill="#2F6A63"/>
+    </g>
+
+    <g transform="translate(34 275)">
+      <rect x="0" y="0" width="176" height="26" rx="13" fill="#E7F1ED"/>
+      <text x="88" y="18" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="14" font-weight="700" fill="#2F6A63">
+        院外过程被持续接住
+      </text>
+    </g>
+  </g>
+
+  <g stroke="#C45E38" stroke-width="3" opacity="0.28">
+    <path d="M690 276 C728 256, 760 270, 792 294" fill="none" stroke-dasharray="8 10"/>
+    <path d="M690 340 C728 352, 760 346, 792 320" fill="none" stroke-dasharray="8 10"/>
+  </g>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFF8EA"/>
+      <stop offset="100%" stop-color="#F0E0C2"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="12" stdDeviation="18" flood-color="#17313B" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <text x="86" y="88" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="42" font-weight="800" fill="#17313B">从“答案”往回推，找到真正的问题</text>
+  <text x="88" y="132" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="22" fill="#53686B">用户说出的往往是方案，产品经理要追问背后的原因</text>
+  <g transform="translate(86 205)" filter="url(#shadow)">
+    <rect x="0" y="0" width="310" height="110" rx="28" fill="#FFFFFF"/>
+    <text x="155" y="66" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="28" font-weight="700" fill="#17313B">“我要一个按钮”</text>
+  </g>
+  <g transform="translate(86 355)" filter="url(#shadow)">
+    <rect x="0" y="0" width="310" height="110" rx="28" fill="#FFFFFF"/>
+    <text x="155" y="66" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="28" font-weight="700" fill="#17313B">“我要一个页面”</text>
+  </g>
+  <g transform="translate(86 505)" filter="url(#shadow)">
+    <rect x="0" y="0" width="310" height="110" rx="28" fill="#FFFFFF"/>
+    <text x="155" y="66" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="28" font-weight="700" fill="#17313B">“我要一个功能”</text>
+  </g>
+  <path d="M435 260 C548 260 548 338 660 338" stroke="#D87748" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <path d="M435 410 C548 410 548 338 660 338" stroke="#D87748" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <path d="M435 560 C548 560 548 338 660 338" stroke="#D87748" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <circle cx="690" cy="338" r="108" fill="#17313B" filter="url(#shadow)"/>
+  <text x="690" y="318" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="25" font-weight="700" fill="#F2C14E">往回推</text>
+  <text x="690" y="358" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="25" font-weight="700" fill="#FFFFFF">真实问题</text>
+  <g transform="translate(860 226)" filter="url(#shadow)">
+    <rect x="0" y="0" width="262" height="225" rx="34" fill="#FFFFFF"/>
+    <text x="132" y="72" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="29" font-weight="800" fill="#17313B">值得解决吗？</text>
+    <line x1="48" y1="108" x2="214" y2="108" stroke="#F2C14E" stroke-width="8" stroke-linecap="round"/>
+    <text x="132" y="154" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="22" fill="#53686B">真实</text>
+    <text x="132" y="190" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="22" fill="#53686B">具体</text>
+  </g>
+</svg>

@@ -1,0 +1,26 @@
+{
+  "jobs": 3,
+  "tasks": [
+    {
+      "id": "01-framework-guideline-path",
+      "promptFiles": ["prompts/01-framework-guideline-path.md"],
+      "image": "01-framework-guideline-path.png",
+      "ar": "16:9",
+      "quality": "2k"
+    },
+    {
+      "id": "02-flowchart-uncertainty-question",
+      "promptFiles": ["prompts/02-flowchart-uncertainty-question.md"],
+      "image": "02-flowchart-uncertainty-question.png",
+      "ar": "16:9",
+      "quality": "2k"
+    },
+    {
+      "id": "03-comparison-ai-answer-vs-context",
+      "promptFiles": ["prompts/03-comparison-ai-answer-vs-context.md"],
+      "image": "03-comparison-ai-answer-vs-context.png",
+      "ar": "16:9",
+      "quality": "2k"
+    }
+  ]
+}
